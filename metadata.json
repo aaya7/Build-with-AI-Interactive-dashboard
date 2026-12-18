@@ -1,0 +1,6 @@
+{
+  "name": "Ledger — Sales Data Explorer",
+  "description": "Interactive multi-view sales analytics dashboard for exploring product performance, revenue trends, payment methods, and custom chart configurations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
